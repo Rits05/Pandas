@@ -1,0 +1,51 @@
+employee_id,name,age,salary,experience,city,department,performance_rating
+101,John Doe,47.0,55000.0,7.0,Los Angeles,IT,
+102,Jane Smith,,40000.0,6.0,Ahmedabad,,2.0
+103,Priya Singh,37.0,50000.0,14.0,New York,Marketing,4.0
+104,Michael Lee,30.0,60000.0,3.0,,,3.0
+105,Jane Smith,47.0,70000.0,17.0,Bangalore,,3.0
+106,Lara Croft,35.0,80000.0,6.0,New York,Support,3.0
+107,Ayesha Ahmed,27.0,65000.0,8.0,Mumbai,HR,2.0
+108,Ali Khan,43.0,85000.0,5.0,Delhi,Finance,3.0
+109,Priya Singh,31.0,85000.0,10.0,New York,Sales,3.0
+110,Ali Khan,30.0,80000.0,10.0,Hyderabad,Operations,4.0
+111,Michael Lee,31.0,75000.0,17.0,Ahmedabad,IT,4.0
+112,Michael Lee,40.0,70000.0,2.0,Los Angeles,Marketing,4.0
+113,Anil Mehta,36.0,80000.0,14.0,Seattle,Sales,
+114,Priya Singh,48.0,55000.0,20.0,San Francisco,Finance,
+115,Tom Hanks,40.0,45000.0,16.0,San Francisco,IT,5.0
+116,Laura Brown,48.0,45000.0,17.0,Seattle,IT,3.0
+117,Sunita Sharma,35.0,55000.0,7.0,,Sales,
+118,Ali Khan,48.0,75000.0,4.0,Hyderabad,Marketing,3.0
+119,Lara Croft,37.0,50000.0,17.0,Delhi,Finance,3.0
+120,Kunal Shah,38.0,40000.0,7.0,Mumbai,,5.0
+121,Ayesha Ahmed,,40000.0,20.0,,,
+122,Ali Khan,40.0,50000.0,8.0,Delhi,Operations,5.0
+123,Ayesha Ahmed,49.0,70000.0,13.0,Los Angeles,HR,4.0
+124,Jane Smith,45.0,85000.0,20.0,,HR,
+125,Raj Patel,41.0,70000.0,4.0,San Francisco,Support,
+126,Priya Singh,27.0,,20.0,New York,Support,2.0
+127,Nina Roy,39.0,50000.0,12.0,Chicago,Finance,3.0
+128,Chris Paul,33.0,65000.0,17.0,Hyderabad,HR,2.0
+129,James Bond,47.0,75000.0,1.0,New York,,4.0
+130,Kunal Shah,29.0,,16.0,,IT,
+131,Ayesha Ahmed,36.0,40000.0,18.0,Ahmedabad,,
+132,James Bond,42.0,75000.0,10.0,Delhi,HR,2.0
+133,Michael Lee,45.0,85000.0,9.0,Los Angeles,,5.0
+134,Sunita Sharma,26.0,75000.0,6.0,Chicago,Sales,2.0
+135,Emily Davis,38.0,75000.0,9.0,Seattle,,5.0
+136,Sunita Sharma,28.0,55000.0,3.0,Seattle,HR,5.0
+137,David Kim,30.0,85000.0,20.0,Seattle,Support,
+138,Sara Ali,32.0,,,Chicago,HR,2.0
+139,Priya Singh,46.0,65000.0,17.0,,,2.0
+140,Laura Brown,42.0,75000.0,4.0,New York,Support,
+141,Raj Patel,45.0,50000.0,3.0,Seattle,Finance,5.0
+142,Ayesha Ahmed,29.0,45000.0,13.0,,HR,4.0
+143,Ayesha Ahmed,32.0,45000.0,3.0,New York,Marketing,2.0
+144,Chris Paul,35.0,55000.0,7.0,Delhi,HR,
+145,Tom Hanks,35.0,85000.0,16.0,Seattle,Sales,
+146,Tom Hanks,29.0,80000.0,8.0,,HR,3.0
+147,Kunal Shah,27.0,65000.0,18.0,New York,Sales,5.0
+148,Priya Singh,45.0,85000.0,6.0,Los Angeles,HR,5.0
+149,Sunita Sharma,47.0,55000.0,16.0,Bangalore,Operations,3.0
+150,Raj Patel,37.0,85000.0,12.0,Chicago,HR,4.0

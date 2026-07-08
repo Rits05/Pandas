@@ -1,0 +1,84 @@
+1. Data Loading & Inspection
+Load the dataset into a pandas DataFrame.
+
+Display the first 5 and last 5 rows.
+
+Check the shape of the dataset (rows & columns).
+
+Get the column names and data types.
+
+Generate descriptive statistics for numerical columns.
+
+Show the count of non-null values in each column.
+
+2. Data Selection & Filtering
+Select only the name and salary columns.
+
+Get details of employees with a salary greater than 60000.
+
+Find all employees whose city is 'New York' or 'Bangalore'.
+
+Display employees aged between 30 and 40.
+
+Select employees with missing department values.
+
+3. Data Cleaning
+Fill missing department with 'Unknown'.
+
+Replace missing performance_rating with the average rating.
+
+Drop rows where age is missing.
+
+Remove duplicate rows based on employee_id.
+
+4. Sorting & Ranking
+Sort employees by salary in descending order.
+
+Sort employees first by department then by experience (both ascending).
+
+Rank employees based on salary (highest salary gets rank 1).
+
+5. Aggregations & Grouping
+Find the average salary of all employees.
+
+Calculate the maximum experience for each department.
+
+Count the number of employees in each city.
+
+Find the mean performance rating per department.
+
+6. String Operations
+Convert all names to uppercase.
+
+Extract the first name from the name column.
+
+Count how many employees have 'Smith' in their name.
+
+7. Applying Functions
+Create a new column bonus as 10% of salary.
+
+Create a column salary_level with values:
+
+'High' if salary > 60000
+
+'Medium' if salary between 40000–60000
+
+'Low' if salary < 40000
+
+Apply a function to increase salary by 5% for employees with experience > 10 years.
+
+8. Merging & Joining (Extra Challenge)
+Create another DataFrame with columns employee_id and project_name, then join with the main DataFrame.
+
+Merge DataFrames to add project_name for each employee.
+
+9. Advanced Operations
+Pivot table: Show average salary for each department & city.
+
+Cross-tab: Show counts of employees per department vs. performance rating.
+
+Get the top 3 highest-paid employees per department.
+
+Calculate the correlation between age, salary, and experience.
+
+Save the cleaned DataFrame to a new CSV file.
